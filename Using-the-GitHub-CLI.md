@@ -62,9 +62,38 @@ In this terminal, type `git init` and hit enter. That'll initialize a local repo
 
 # Logging In
 
-# Creating New Branches
+Before making any commits, the CLI will ask you to tell it who you are. In order to do this, we'll use two `git config` calls.
+
+1. `git config user.name "myUserName"` - Replace "myUserName" with your GitHub username (keep the quotes!)
+2. `git config user.email "myemail@provider.com"` - Do the same here, except with your email.
+
+Once that's done, you'll be able to start making commits!
 
 # Adding Remotes
+
+**Remotes** are URLs that point to remote repositories. On GitHub, all HTTPS remotes to repos are public, because code on GitHub is open source and can be contributed to by anyone.
+
+To find a remote URL, go to the "Clone or Download" button in a repository.
+
+![Can't miss that green button!](http://i65.tinypic.com/351e7tj.jpg)
+
+Clicking the little clipboard icon next to the url will copy it automatically. From there, you can add the remote to your local repository through the CLI using `git remote`.
+
+`git remote add [name] [URL]` is the easiest way to add the remote. Usually, the `name` for the default remote in a local repo is `origin`, but any name will work.
+
+With my example-repo, adding a remote will look like this:
+
+![Use "git remote" after to make sure it registered](http://i65.tinypic.com/2q9wcq9.jpg)
+
+# Creating New Branches
+
+**Branches** are another feature of version control. They're used to separate code in the same repository into different versions, or *branches*, of the original code. For example, the `master` branch might be for code that officially works, while the `dev` branch may be for code in development, and the `testing` branch might be for adding experimental features.
+
+To create a new branch, go back to the console and type `git checkout -b [branchName]`, like so:
+
+![](http://i63.tinypic.com/dq6mte.jpg)
+
+Now, the new branch should show up in place of `master` next to 
 
 # Pushing
 
