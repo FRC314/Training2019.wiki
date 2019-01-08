@@ -56,7 +56,7 @@ Inside the folder, right click and choose "Git bash here."
 
 That'll open a shiny cool window that looks like this:
 
-![Ooh, pretty!](http://i64.tinypic.com/10qdldh.jpg)
+![Ooh, pretty!](http://i67.tinypic.com/16idrfb.jpg)
 
 In this terminal, type `git init` and hit enter. That'll initialize a local repo in that folder, and you should see a message stating so. If you've turned on the option to show hidden files in Windows Explorer, you'll see a brand new `.git` folder there. That's where Git does all the behind the scenes work.
 
