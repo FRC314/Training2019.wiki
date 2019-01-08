@@ -93,10 +93,64 @@ To create a new branch, go back to the console and type `git checkout -b [branch
 
 ![](http://i63.tinypic.com/dq6mte.jpg)
 
-Now, the new branch should show up in place of `master` next to 
+Now, the new branch should show up in place of where `master` was, showing that it's been changed.
+
+# Making Commits
+
+A **commit** is like saving all your code into a container you can open up later, even after you've made other commits. This is the main part of version control. The commands for this are `git add` and `git commit`.
+
+If you've been following along so far, what you'll want to do now is create a new file in the directory you initialized the git repo in. You can do this by right clicking in the folder and having Windows create a new text file:
+
+![](http://i67.tinypic.com/14nivyf.jpg)
+
+Call it `README.md` (with the first part in all caps; and make sure you delete the original `.txt` ending!). Open it up in your favorite text editor (Notepad will even do the trick) and type away, then save it.
+
+Going back to the command line, type `git add README.md`. This will add the README file the commit. You can also do `git add .`, which adds all files in the directory (except anything mentioned in a `.gitignore` file; more on that later).
+
+After that, type `git commit`. If you want to add a message, like "initial commit," you can type `git commit -m "Message Here"` instead. Make sure to wrap the message in the quotation marks! Now you're done with committing, and it's time to push changes.
+
+The command process should look something like this:
+
+![](http://i66.tinypic.com/vgsx0z.jpg)
 
 # Pushing
 
+**Pushing code** refers to overwriting files in the remote repository with new or updated files from the local repository. The command for this is `git push`. 
+
+Normally, the protocol for pushing to repos will be `git push [remote name] [branch name]`, but in this case, since a new branch was made, it's a little different.
+
+Type `git push -u [remote] [branch]`, where remote is what you made the original remote (like "origin"), and branch is the branch name you made earlier (like "example-branch"). The little `-u` means "upstream," and is how you create a branch in the remote repository that's linked to an existing local repo branch.
+
+If this doesn't work, you may have to re-add the remote that was made earlier by grabbing the URL again and doing `git remote set-url [remote] [URL]`. If it did work, then congrats! Go to your repository on the GitHub website, navigate to the branch you made, and voila.
+
 # Pulling
 
-# Writing Useful Commit Messages
+**Pulling code** refers to overwriting files in the local repository with new or updated files from the remote repository. The command for this is `git pull`.
+
+While you're still on the branch, click the README's little edit icon. Type something new, maybe add a commit message, and then save the changes on the site.
+
+In the CLI, type `git pull [remote] [branch]`. This will grab your repository's README file and make it available locally with the changes. After doing this, if you open up the new file, you should see the changes you made in the web client.
+
+# That's It!
+
+You're all done! Now, you should be able to create remote repos, initialize local ones, interact with remotes, commit changes, and push/pull to/from remote repos.
+
+If you created a repository you don't plan to keep, you can go into the repo's settings and delete it now.
+
+# Reference
+
+`git init` - Initializes a local repository.
+
+`git config` - Used for logging into the CLI.
+
+`git remote` - Used for linking local repos to remote ones.
+
+`git checkout` - Used to switch branches, or create new ones with the `-b` flag.
+
+`git add` - Add files to commit.
+
+`git commit` - Commit changes.
+
+`git push` - Push changes to a remote repository.
+
+`git pull` - Pull changes from a remote repository.
