@@ -1,0 +1,1 @@
+If all else fails, check the [manual](https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf) (code found [here](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system))
