@@ -92,7 +92,7 @@ In order to make sure that you can push changes to the repository, you'll first 
 
 To get started with this part of the tutorial, run the latter command. It should pull the existing README file, and affect nothing else. It should also automatically stage the change for a commit. Feel free to ignore that for the moment.
 
-# Staging Files and Commiting Changes
+# Staging Files and Committing Changes
 
 Staging files to commit is as easy as tapping the plus sign on files you want to add. The plus sign will show up as you roll over items:
 
