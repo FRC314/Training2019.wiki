@@ -1,5 +1,7 @@
 # Installation
 
+## VSCode and WPILib
+
 Before getting started, VSCode and all the extra extensions need to be installed. The good news: WPI provides a handy installer that does all the major work for you. The bad news: this installer is a little over a gigabyte in size, and might take a while to download.
 
 Get the installer from their [official GitHub](https://github.com/wpilibsuite/allwpilib/releases), and unless you've got super fast internet, strap yourself in for a wild ride. A ride consisting of sitting in one spot for a few minutes. Probably.
@@ -12,7 +14,7 @@ On the next screen, make sure you click the "Select/Download VS Code" button. In
 
 Hit that fancy "Execute Install" button and wait for a bit again. When the window saying everything finished pops up, you're done!
 
-# Installing CTRE
+## CTRE
 
 Cross the Road Electronics (CTRE) offers software and libraries made to work with certain robot objects called Talons, which control motors. This is necessary to the robot, as many of the motor controllers we have only work with this software.
 
@@ -82,7 +84,7 @@ Use the terminal that came up and your knowledge from the [Github page here](htt
 
 You'll also need to add a remote manually. Using the next section in the linked page above, add the remote for your repository to the project using the VSCode terminal. Now, you're ready to start making and pushing commits.
 
-# Pulling from Repos
+# Preparing for Remote Interaction
 
 This far into the process, you should have a repository that's already been created and has a README file. Alternatively, you may have a repository already full of working robot code that belongs to the team, and are using the remote from that.
 

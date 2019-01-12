@@ -12,3 +12,12 @@
 * [Pulling](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#pulling)
 * [End](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#thats-it)
 * [Reference](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#reference)
+
+**[Using VSCode](https://github.com/FRC314/Training2019/wiki/Using-VSCode)**
+* [Installation](https://github.com/FRC314/Training2019/wiki/Using-VSCode#installation)
+* [Robot Projects](https://github.com/FRC314/Training2019/wiki/Using-VSCode#creating-robot-projects)
+* [Adding CTRE](https://github.com/FRC314/Training2019/wiki/Using-VSCode#adding-ctre-as-a-dependency)
+* [Managing Git Integration](https://github.com/FRC314/Training2019/wiki/Using-VSCode#managing-git-integration)
+* [Preparing](https://github.com/FRC314/Training2019/wiki/Using-VSCode#preparing-for-remote-interaction)
+* [Staging and Commiting](https://github.com/FRC314/Training2019/wiki/Using-VSCode#staging-files-and-committing-changes)
+* [Pushing and Pulling](https://github.com/FRC314/Training2019/wiki/Using-VSCode#pushing-and-pulling-files)
