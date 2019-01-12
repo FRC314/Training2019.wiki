@@ -22,13 +22,92 @@ This time, you can just keep hitting next/agree/install until it's done with eve
 
 # Creating Robot Projects
 
+Check the desktop for a few new icons made by WPI's installer. One of them should be for VSCode; fire that up for now.
+
+When it's loaded, press `CTRL+shift+P` to open the command palette. Start typing "create" and an option for WPILib's "create a new project" option should come up. Clicking that should get you something like this:
+
+![](http://i65.tinypic.com/2130xo2.jpg)
+
+At the top, with the three buttons in a row, first choose "Template," then "java," and finally "Iterative Robot." Under that you'll need to point the program to a (preferably, dedicated) workspace folder, and then enter a project name and our team number (314). Go ahead and hit the checkbox underneath everything, and then create the project. It should look like this:
+
+![](http://i64.tinypic.com/el9vcy.jpg)
+
+If this is your first time after installation, you may have to restart VSCode after a few minutes. Otherwise, you're finished! Important code can be found under 
+
 # Adding CTRE as a Dependency
+
+After creating the project, if you open the `src` folder, you'll be met with something like this:
+
+![](http://i63.tinypic.com/11tmvd1.jpg)
+
+What we need to add CTRE as a dependency is the `build.gradle` file. Right clicking that will give you an option called "Manage Vendor Libraries", here:
+
+![](http://i64.tinypic.com/116riv9.jpg)
+
+Choose that, and in the palette that opens up, select "Install new libraries (offline)":
+
+![](http://i67.tinypic.com/6fniwj.jpg)
+
+CTRE should be the only one available. Check the box and hit okay:
+
+![](http://i67.tinypic.com/v4mp6q.jpg)
+
+After that, you're pretty much done! In order to make sure everything is working, go to the Robot.java file and create an empty line after line 25. Start typing `private TalonSRX`. A box should show up\* that looks like this:
+
+![It's part of Intellisense](http://i65.tinypic.com/2n8rdyu.jpg)
+
+If you hit tab, the program will automatically complete the name and add the proper dependency needed:
+
+![](http://i63.tinypic.com/wjgvg4.jpg)
+
+You're all set! If you want to keep that line, type a name after (like `exampleTalon`) and add a semicolon.
+
+\* **Note**: *If the box doesn't show up, or VSCode doesn't autocomplete the statement and add the dependency, the language server might not have started yet. Check the bottom left corner to make sure that it isn't still starting.*
 
 # Managing Git Integration
 
-# Staging Files
+Most of the interaction with Git in VSCode will be done through the built-in extension tab on the left side of the program. It's the icon that has a split in the middle:
 
-# Committing Changes
+![It's a reference to branches!](http://i65.tinypic.com/kdx1s1.jpg)
 
+Clicking the white icon in the top right of the source control window gives you the option to initialize a repository in your project. After doing that, you should have a panel that looks like this:
 
+![](http://i64.tinypic.com/2znv5lh.jpg)
 
+Now, what you'll want to do is log in to the CLI so you can make commits. Click the `terminal` option in VSCode's toolbar, and then `New Terminal`:
+
+![](http://i63.tinypic.com/i54ozs.jpg)
+
+Use the terminal that came up and your knowledge from the [Github page here](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#logging-in) to add your credentials to the project from the command line.
+
+You'll also need to add a remote manually. Using the next section in the linked page above, add the remote for your repository to the project using the VSCode terminal. Now, you're ready to start making and pushing commits.
+
+# Pulling from Repos
+
+This far into the process, you should have a repository that's already been created and has a README file. Alternatively, you may have a repository already full of working robot code that belongs to the team, and are using the remote from that.
+
+In order to make sure that you can push changes to the repository, you'll first have to pull from it. Unfortunately, Git may not allow this the normal way (`git pull [remote] [branch]`, or using the `Pull` option in the source control's toolbar), and instead, you'll have to use `git pull --allow-unrelated-histories [remote] [branch]`.
+
+To get started with this part of the tutorial, run the latter command. It should pull the existing README file, and affect nothing else. It should also automatically stage the change for a commit. Feel free to ignore that for the moment.
+
+# Staging Files and Commiting Changes
+
+Staging files to commit is as easy as tapping the plus sign on files you want to add. The plus sign will show up as you roll over items:
+
+![](http://i67.tinypic.com/4qjz9t.jpg)
+
+You can make this easier by rolling over the `Changes` tab and clicking the plus there as well:
+
+![](http://i64.tinypic.com/28m1c3.jpg)
+
+Type a message in the bar above that and hit `CTRL+Enter` to commit the changes. All the files should disappear, as there are no more changes to commit. 
+
+# Pushing and Pulling Files
+
+In the top right of the source control panel, there are now 3 horizontal dots. Clicking the `Push` option will automatically push your changes.
+
+![](http://i66.tinypic.com/2rftssx.jpg)
+
+A popup dialogue may show stating that master has no upstream branch, and asking if you'd like to publish it. Hit **yes**. If all goes well, you shouldn't see any changes or other boxes. Check the repo from GitHub's website in order to make sure all went well.
+
+Pulling changes from the repo may also be done with the pull option in that menu. **Be sure to pull existing repo changes before making new ones.** This minimizes merge conflicts and makes collaboration easier in the long run. Communicate with teammates before pushing and pulling code to be sure that merge conflicts are kept at a minimum.

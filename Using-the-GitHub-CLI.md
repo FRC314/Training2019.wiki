@@ -135,7 +135,7 @@ In the CLI, type `git pull [remote] [branch]`. This will grab your repository's 
 
 You're all done! Now, you should be able to create remote repos, initialize local ones, interact with remotes, commit changes, and push/pull to/from remote repos.
 
-If you created a repository you don't plan to keep, you can go into the repo's settings and delete it now.
+If you created a repository you don't plan to keep, you can go into the repo's settings and delete it now, unless you're keeping it for the next section of the tutorial.
 
 # Reference
 
