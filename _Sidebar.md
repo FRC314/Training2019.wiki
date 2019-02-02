@@ -1,8 +1,8 @@
 **[Home](https://github.com/FRC314/Training2019/wiki)**
 
+**[Using the Github CLI](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI)**
 <details>
-<summary><b><a href="https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI">Using the Github CLI</a></b>
-</summary>
+<summary></summary>
 <p>
 
 * [Getting Started](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#getting-started)
@@ -19,9 +19,12 @@
 
 </p>
 </details>
-<br>
+
+---
+
+**[Using VSCode](https://github.com/FRC314/Training2019/wiki/Using-VSCode)**
 <details>
-<summary><b><a href="https://github.com/FRC314/Training2019/wiki/Using-VSCode">Using VSCode</a></b>
+<summary>
 </summary>
 <p>
 

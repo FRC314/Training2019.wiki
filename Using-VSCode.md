@@ -1,4 +1,8 @@
 # Installation
+<details>
+<summary>
+</summary>
+<p>
 
 ## VSCode and WPILib
 
@@ -22,7 +26,16 @@ The download is located [here](http://www.ctr-electronics.com/control-system/hro
 
 This time, you can just keep hitting next/agree/install until it's done with everything. At the end, uncheck the "View Release Notes" box and click finish. You're done!
 
+</p>
+</details>
+
+---
+
 # Creating Robot Projects
+<details>
+<summary>
+</summary>
+<p>
 
 Check the desktop for a few new icons made by WPI's installer. One of them should be for VSCode; fire that up for now.
 
@@ -34,9 +47,18 @@ At the top, with the three buttons in a row, first choose "Template," then "java
 
 ![](http://i64.tinypic.com/el9vcy.jpg)
 
-If this is your first time after installation, you may have to restart VSCode after a few minutes. Otherwise, you're finished! Important code can be found under 
+If this is your first time after installation, you may have to restart VSCode after a few minutes. Otherwise, you're finished! Important code can be found under
+
+</p>
+</details>
+
+---
 
 # Adding CTRE as a Dependency
+<details>
+<summary>
+</summary>
+<p>
 
 After creating the project, if you open the `src` folder, you'll be met with something like this:
 
@@ -66,7 +88,16 @@ You're all set! If you want to keep that line, type a name after (like `exampleT
 
 \* **Note**: *If the box doesn't show up, or VSCode doesn't autocomplete the statement and add the dependency, the language server might not have started yet. Check the bottom left corner to make sure that it isn't still starting.*
 
+</p>
+</details>
+
+---
+
 # Managing Git Integration
+<details>
+<summary>
+</summary>
+<p>
 
 Most of the interaction with Git in VSCode will be done through the built-in extension tab on the left side of the program. It's the icon that has a split in the middle:
 
@@ -84,7 +115,16 @@ Use the terminal that came up and your knowledge from the [Github page here](htt
 
 You'll also need to add a remote manually. Using the next section in the linked page above, add the remote for your repository to the project using the VSCode terminal. Now, you're ready to start making and pushing commits.
 
+</p>
+</details>
+
+---
+
 # Preparing for Remote Interaction
+<details>
+<summary>
+</summary>
+<p>
 
 This far into the process, you should have a repository that's already been created and has a README file. Alternatively, you may have a repository already full of working robot code that belongs to the team, and are using the remote from that.
 
@@ -92,7 +132,16 @@ In order to make sure that you can push changes to the repository, you'll first 
 
 To get started with this part of the tutorial, run the latter command. It should pull the existing README file, and affect nothing else. It should also automatically stage the change for a commit. Feel free to ignore that for the moment.
 
+</p>
+</details>
+
+---
+
 # Staging Files and Committing Changes
+<details>
+<summary>
+</summary>
+<p>
 
 Staging files to commit is as easy as tapping the plus sign on files you want to add. The plus sign will show up as you roll over items:
 
@@ -104,7 +153,16 @@ You can make this easier by rolling over the `Changes` tab and clicking the plus
 
 Type a message in the bar above that and hit `CTRL+Enter` to commit the changes. All the files should disappear, as there are no more changes to commit. 
 
+</p>
+</details>
+
+---
+
 # Pushing and Pulling Files
+<details>
+<summary>
+</summary>
+<p>
 
 In the top right of the source control panel, there are now 3 horizontal dots. Clicking the `Push` option will automatically push your changes.
 
@@ -113,3 +171,6 @@ In the top right of the source control panel, there are now 3 horizontal dots. C
 A popup dialogue may show stating that master has no upstream branch, and asking if you'd like to publish it. Hit **yes**. If all goes well, you shouldn't see any changes or other boxes. Check the repo from GitHub's website in order to make sure all went well.
 
 Pulling changes from the repo may also be done with the pull option in that menu. **Be sure to pull existing repo changes before making new ones.** This minimizes merge conflicts and makes collaboration easier in the long run. Communicate with teammates before pushing and pulling code to be sure that merge conflicts are kept at a minimum.
+
+</p>
+</details>
