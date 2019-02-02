@@ -1,6 +1,6 @@
 # Github
 
-## Videos
+### Videos
 
 Git & GitHub Crash Course: [X](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
 
@@ -8,7 +8,7 @@ Git It? How to Use Git and Github: [X](https://www.youtube.com/watch?v=HkdAHXoRt
 
 Version Control in VS Code: [X](https://code.visualstudio.com/docs/introvideos/versioncontrol) (Official website version)
 
-## Reference
+### Reference
 
 Git CLI reference: [X](https://git-scm.com/docs)
 
@@ -17,7 +17,7 @@ GitHub Help: [X](https://help.github.com/categories/github-pages-basics/)
 
 # VS Code
 
-## Videos
+### Videos
 
 VS Code - Setup and Basics: [X](https://www.youtube.com/watch?v=SYRwSyjD8oI) (Official Youtube channel)
 
@@ -25,7 +25,7 @@ Getting Started with Visual Studio Code: [X](https://www.youtube.com/watch?v=Sdg
 
 VSCode Tutorials #1 - Introduction: [X](https://www.youtube.com/watch?v=4q1tD39Mk_A) (Part of a series)
 
-## Reference
+### Reference
 
 VSCode Docs: [X](https://code.visualstudio.com/docs)
 
@@ -36,13 +36,13 @@ VSCode Basics: [X](https://github.com/Microsoft/vscode-docs/blob/master/docs/edi
 
 # Java
 
-## Videos
+### Videos
 
 Java Tutorial for Beginners: [X](https://www.youtube.com/watch?v=le5qtWe-650&list=PLxR8wnDH3oeF3QF547DnPcRCLtbi0Boqy) (Youtube playlist)
 
 FRC Java Programming Tutorial: [X](https://www.youtube.com/watch?v=b3buDnD8vWc&list=PLUSdSy9CkwBIiISFMa_ThWmtFCKtYLUE_) (Playlist; from East Robotics)
 
-## Reference
+### Reference
 
 Language Documentation: [X](https://docs.oracle.com/javase/tutorial/index.html)
 
@@ -54,7 +54,7 @@ Java Language Basics: [X](https://www.ibm.com/developerworks/java/tutorials/j-in
 
 # WPILib and CTRE
 
-## Reference
+### Reference
 
 Java Docs: [X](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
@@ -64,6 +64,6 @@ CTRE Java: [X](http://ctr-electronics.com/downloads/api/java/html/index.html)
 
 # General Programming
 
-## Resources
+### Resources
 
 Team Organization and Guidelines: [X](https://docs.google.com/document/d/18aZxpZ-0nrhbfCFs_726LNpO-nlYbYCe9KXvI_X_RuM/edit?usp=sharing) (Out of date; optimized for C++)

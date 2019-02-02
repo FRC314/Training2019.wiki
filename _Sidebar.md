@@ -46,7 +46,7 @@
 * [Functions](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#functions)
 * [Classes](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#classes)
 * [Creating Robot Objects](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#creating-robot-objects)
-* [Organizing and Naming](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#organizing-and-naming)
+* [Organization and Naming](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#organization-and-naming)
 
 </p>
 </details>
