@@ -3,6 +3,7 @@
 <details>
 <summary><b><a href="https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI">Using the Github CLI</a></b></summary>
 <p>
+
 * [Getting Started](https://github.com/FRC314/Training2019/wiki/Using-GitHub#getting-started)
 * [Creating a Remote Repo](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#creating-a-remote-repository)
 * [Initializing Local Repos](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#initializing-local-repos)
@@ -14,6 +15,7 @@
 * [Pulling](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#pulling)
 * [End](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#thats-it)
 * [Reference](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#reference)
+
 </p>
 </details>
 
