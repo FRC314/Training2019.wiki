@@ -1,4 +1,8 @@
 # Getting Started
+<details>
+<summary>
+</summary>
+<p>
 
 The **GitHub CLI** is a command line interface which interacts with GitHub's own API, and is an essential part of version management. Installation is fast and easy.
 
@@ -10,11 +14,20 @@ When you reach the window with different checkboxes for components, make sure it
 
 After this window, the installer should ask about your default Git editor. Ignore that and just hit next. The next page will be titled "Adjusting your PATH environment." Make sure it's set to the middle option, and hit next again.
 
-![It should say "Git from the command line and also from 3rd-party software"](http://i66.tinypic.com/993z10.jpg)
+![It should say "Git from the comamand line and also from 3rd-party software"](http://i66.tinypic.com/993z10.jpg)
 
 The rest of the installation process can be clicked through with the next button again, until the button changes to say "install." Hit that, and when it finishes, you're all done! Uncheck the box saying "View Release Notes," and tap "Finish."
 
+</p>
+</details>
+
+---
+
 # Creating a Remote Repository
+<details>
+<summary>
+</summary>
+<p>
 
 A **repository** is where project files are stored. They come with many useful features, including specified releases, wikis like this one, and version control. Each repository tracks any and all changes through **commits**, just in case you need to backtrack to a version before an issue cropped up. "Remote" means that the repository doesn't exist on your machine, and instead is reached through server calls.
 
@@ -44,7 +57,16 @@ Finish the repo and you'll be met with a screen like this:
 
 \* **Best Practices:** *Unless you're doing this at home, do this from your browser's (preferably, Google Chrome) incognito/private browsing mode. This ensures privacy and prevents others from tampering with your account.*
 
+</p>
+</details>
+
+---
+
 # Initializing Local Repos
+<details>
+<summary>
+</summary>
+<p>
 
 **Local repositories** are repos that *are* on your machine. If you want version control without a handy website to use, and only plan to keep your code on your computer, you'd initialize a local repo and commit only to that. You also need a local repo if you plan to push code into a remote repo, as it handles staging changes and commit messages, which is why initializing locally is required.
 
@@ -60,7 +82,16 @@ That'll open a shiny cool window that looks like this:
 
 In this terminal, type `git init` and hit enter. That'll initialize a local repo in that folder, and you should see a message stating so. If you've turned on the option to show hidden files in Windows Explorer, you'll see a brand new `.git` folder there. That's where Git does all the behind the scenes work.
 
+</p>
+</details>
+
+---
+
 # Logging In
+<details>
+<summary>
+</summary>
+<p>
 
 Before making any commits, the CLI will ask you to tell it who you are. In order to do this, we'll use two `git config` calls.
 
@@ -69,7 +100,16 @@ Before making any commits, the CLI will ask you to tell it who you are. In order
 
 Once that's done, you'll be able to start making commits!
 
+</p>
+</details>
+
+---
+
 # Adding Remotes
+<details>
+<summary>
+</summary>
+<p>
 
 **Remotes** are URLs that point to remote repositories. On GitHub, all HTTPS remotes to repos are public, because code on GitHub is open source and can be contributed to by anyone.
 
@@ -85,7 +125,16 @@ With my example-repo, adding a remote will look like this:
 
 ![Use "git remote" after to make sure it registered](http://i65.tinypic.com/2q9wcq9.jpg)
 
+</p>
+</details>
+
+---
+
 # Creating New Branches
+<details>
+<summary>
+</summary>
+<p>
 
 **Branches** are another feature of version control. They're used to separate code in the same repository into different versions, or *branches*, of the original code. For example, the `master` branch might be for code that officially works, while the `dev` branch may be for code in development, and the `testing` branch might be for adding experimental features.
 
@@ -95,7 +144,16 @@ To create a new branch, go back to the console and type `git checkout -b [branch
 
 Now, the new branch should show up in place of where `master` was, showing that it's been changed.
 
+</p>
+</details>
+
+---
+
 # Making Commits
+<details>
+<summary>
+</summary>
+<p>
 
 A **commit** is like saving all your code into a container you can open up later, even after you've made other commits. This is the main part of version control. The commands for this are `git add` and `git commit`.
 
@@ -113,7 +171,16 @@ The command process should look something like this:
 
 ![](http://i66.tinypic.com/vgsx0z.jpg)
 
+</p>
+</details>
+
+---
+
 # Pushing
+<details>
+<summary>
+</summary>
+<p>
 
 **Pushing code** refers to overwriting files in the remote repository with new or updated files from the local repository. The command for this is `git push`. 
 
@@ -123,7 +190,16 @@ Type `git push -u [remote] [branch]`, where remote is what you made the original
 
 If this doesn't work, you may have to re-add the remote that was made earlier by grabbing the URL again and doing `git remote set-url [remote] [URL]`. If it did work, then congrats! Go to your repository on the GitHub website, navigate to the branch you made, and voila.
 
+</p>
+</details>
+
+---
+
 # Pulling
+<details>
+<summary>
+</summary>
+<p>
 
 **Pulling code** refers to overwriting files in the local repository with new or updated files from the remote repository. The command for this is `git pull`.
 
@@ -131,13 +207,22 @@ While you're still on the branch, click the README's little edit icon. Type some
 
 In the CLI, type `git pull [remote] [branch]`. This will grab your repository's README file and make it available locally with the changes. After doing this, if you open up the new file, you should see the changes you made in the web client.
 
+</p>
+</details>
+
+---
+
 # That's It!
+<details>
+<summary>
+</summary>
+<p>
 
 You're all done! Now, you should be able to create remote repos, initialize local ones, interact with remotes, commit changes, and push/pull to/from remote repos.
 
 If you created a repository you don't plan to keep, you can go into the repo's settings and delete it now, unless you're keeping it for the next section of the tutorial.
 
-# Reference
+## Reference
 
 `git init` - Initializes a local repository.
 
@@ -154,3 +239,8 @@ If you created a repository you don't plan to keep, you can go into the repo's s
 `git push` - Push changes to a remote repository.
 
 `git pull` - Pull changes from a remote repository.
+
+More info can be found on the [Resources page](https://github.com/FRC314/Training2019/wiki/Resources)
+
+</p>
+</details>
