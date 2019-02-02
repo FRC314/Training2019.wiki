@@ -13,6 +13,7 @@ Version Control in VS Code: [X](https://code.visualstudio.com/docs/introvideos/v
 Git CLI reference: [X](https://git-scm.com/docs)
 
 GitHub Guides: [X](https://guides.github.com/)
+
 GitHub Help: [X](https://help.github.com/categories/github-pages-basics/)
 
 # VS Code
