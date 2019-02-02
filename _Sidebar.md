@@ -5,7 +5,7 @@
 </summary>
 <p>
 
-* [Getting Started](https://github.com/FRC314/Training2019/wiki/Using-GitHub#getting-started)
+* [Getting Started](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#getting-started)
 * [Creating a Remote Repo](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#creating-a-remote-repository)
 * [Initializing Local Repos](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#initializing-local-repos)
 * [Logging In](https://github.com/FRC314/Training2019/wiki/Using-the-GitHub-CLI#logging-in)

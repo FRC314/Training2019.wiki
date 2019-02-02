@@ -1,6 +1,6 @@
 <details>
 <summary>
-<h1>Getting Started</h1>
+Getting Started
 </summary>
 <p>
 
@@ -23,7 +23,7 @@ The rest of the installation process can be clicked through with the next button
 
 <details>
 <summary>
-<h1>Creating a Remote Repository</h1>
+Creating a Remote Repository
 </summary>
 <p>
 
@@ -60,7 +60,7 @@ Finish the repo and you'll be met with a screen like this:
 
 <details>
 <summary>
-<h1>Initializing Local Repos</h1>
+Initializing Local Repos
 </summary>
 <p>
 
@@ -83,7 +83,7 @@ In this terminal, type `git init` and hit enter. That'll initialize a local repo
 
 <details>
 <summary>
-<h1>Logging In</h1>
+Logging In
 </summary>
 <p>
 
@@ -99,7 +99,7 @@ Once that's done, you'll be able to start making commits!
 
 <details>
 <summary>
-<h1>Adding Remotes</h1>
+Adding Remotes
 </summary>
 <p>
 
@@ -122,7 +122,7 @@ With my example-repo, adding a remote will look like this:
 
 <details>
 <summary>
-<h1>Creating New Branches</h1>
+Creating New Branches
 </summary>
 <p>
 
@@ -139,7 +139,7 @@ Now, the new branch should show up in place of where `master` was, showing that 
 
 <details>
 <summary>
-<h1>Making Commits</h1>
+Making Commits
 </summary>
 <p>
 
@@ -164,7 +164,7 @@ The command process should look something like this:
 
 <details>
 <summary>
-<h1>Pushing</h1>
+Pushing
 </summary>
 <p>
 
@@ -181,7 +181,7 @@ If this doesn't work, you may have to re-add the remote that was made earlier by
 
 <details>
 <summary>
-<h1>Pulling</h1>
+Pulling
 </summary>
 <p>
 
@@ -196,7 +196,7 @@ In the CLI, type `git pull [remote] [branch]`. This will grab your repository's 
 
 <details>
 <summary>
-<h1>That's It!</h1>
+That's It!
 </summary>
 <p>
 
