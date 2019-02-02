@@ -46,17 +46,21 @@ FRC Java Programming Tutorial: [X](https://www.youtube.com/watch?v=b3buDnD8vWc&l
 
 Language Documentation: [X](https://docs.oracle.com/javase/tutorial/index.html)
 
-Learn Java Basics: [X](https://www.codecademy.com/learn/learn-java) (Codecademy)
+Codecademy Java Course: [X](https://www.codecademy.com/learn/learn-java)
+
+Sololearn Java Course: [X](https://www.sololearn.com/Course/Java/)
 
 Java Language Basics: [X](https://www.ibm.com/developerworks/java/tutorials/j-introtojava1/index.html) (IBM)
 
-# WPILib
+# WPILib and CTRE
 
 ## Reference
 
 Java Docs: [X](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
 Java screensteps: [X](https://wpilib.screenstepslive.com/s/currentCS/m/java)
+
+CTRE Java: [X](http://ctr-electronics.com/downloads/api/java/html/index.html)
 
 # General Programming
 

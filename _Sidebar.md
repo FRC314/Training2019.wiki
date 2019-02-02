@@ -35,3 +35,31 @@
 
 </p>
 </details>
+
+<details>
+<summary><b><a href="https://github.com/FRC314/Training2019/wiki/Coding-with-Java">Coding with Java</a></b>
+</summary>
+<p>
+
+* [Intro](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#intro)
+* [Variables](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#variables)
+* [Functions](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#functions)
+* [Classes](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#classes)
+* [Creating Robot Objects](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#creating-robot-objects)
+* [Organizing and Naming](https://github.com/FRC314/Training2019/wiki/Coding-with-Java#organizing-and-naming)
+
+</p>
+</details>
+
+<details>
+<summary><b><a href="https://github.com/FRC314/Training2019/wiki/Resources">Resources</a></b>
+</summary>
+<p>
+
+* [Github](https://github.com/FRC314/Training2019/wiki/Resources#github)
+* [VS Code](https://github.com/FRC314/Training2019/wiki/Resources#vs-code)
+* [Java](https://github.com/FRC314/Training2019/wiki/Resources#java)
+* [WPILib and CTRE](https://github.com/FRC314/Training2019/wiki/Resources#wpilib-and-ctre)
+* [General Programming](https://github.com/FRC314/Training2019/wiki/Resources#general-programming)
+</p>
+</details>
